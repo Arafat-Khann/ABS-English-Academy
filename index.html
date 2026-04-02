@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>English Academy | IELTS & English Preparation</title>
+  <meta name="description" content="English Academy - Trusted IELTS coaching in Peshawar, Pakistan. Enroll now for Academic, General, Life Skills, Spoken English, PTE, TOEFL, OET." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://kit.fontawesome.com/a2d9a9d7db.js" crossorigin="anonymous"></script>
+  <style>
+    :root {
+      --color-primary: #214A63;
+      --color-accent: #46A9B8;
+      --color-light-accent: #6FC3CF;
+      --color-background: #F2F4F5;
+      --color-base: #FFFFFF;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--color-background); color: #1F2937; }
+    .bg-primary { background-color: var(--color-primary); }
+    .text-primary { color: var(--color-primary); }
+    .text-accent { color: var(--color-accent); }
+    .bg-accent { background-color: var(--color-accent); }
+    .hover-bg-accent:hover { background-color: var(--color-accent); }
+    .hero-accent { background: linear-gradient(135deg, #214A63 55%, #46A9B8 100%); }
+    .glass { background: rgba(255,255,255,0.75); backdrop-filter: blur(8px); border: 1px solid rgba(255,255,255,0.5); }
+    .box-shadow { box-shadow: 0 10px 35px rgba(33,74,99,0.18); }
+    .animate-fade { opacity: 0; transform: translateY(18px); transition: all .7s ease-out; }
+    .animate-fade.show { opacity: 1; transform: translateY(0); }
+    .counter { font-weight: 700; }
+    .navbar-scrolled { backdrop-filter: blur(9px); background: rgba(255,255,255,0.87); }
+    .section-title { color: var(--color-primary); }
+    .max-width { max-width: 1200px; }
+  </style>
+</head>
+<body>
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/923199163311" target="_blank" rel="noreferrer" class="fixed right-4 bottom-6 z-50 inline-flex items-center gap-2 rounded-full bg-[#25D366] px-4 py-3 text-white shadow-lg transition hover:scale-105">
+    <i class="fab fa-whatsapp"></i> WhatsApp
+  </a>
+
+  <!-- Navbar -->
+  <header id="top" class="sticky top-0 z-40 border-b border-gray-200 bg-white/95 backdrop-blur-xl transition-all duration-300" data-navbar>
+    <div class="mx-auto flex h-16 w-full max-width items-center justify-between px-4 sm:px-6 lg:px-8">
+      <a href="#top" class="flex items-center gap-2 text-primary">
+        <img src="images/logo.png" alt="English Academy" class="h-10 w-auto object-contain" />
+        <span class="text-2xl font-extrabold tracking-tight">ENGLISH ACADEMY</span>
+      </a>
+      <nav class="hidden items-center gap-6 text-sm font-semibold text-slate-700 md:flex" id="desktopNav">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#results" class="nav-link">Results</a>
+        <a href="#schedule" class="nav-link">Schedule</a>
+        <a href="#admission" class="nav-link">Admission</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button data-menu-btn class="md:hidden rounded-lg border border-slate-300 px-3 py-2 text-slate-700" aria-label="Toggle menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+    <div class="hidden border-t border-gray-200 bg-white md:hidden" data-menu>
+      <div class="flex flex-col gap-2 px-5 pb-4 pt-3">
+        <a href="#home" class="nav-link py-2">Home</a>
+        <a href="#about" class="nav-link py-2">About</a>
+        <a href="#services" class="nav-link py-2">Services</a>
+        <a href="#results" class="nav-link py-2">Results</a>
+        <a href="#schedule" class="nav-link py-2">Schedule</a>
+        <a href="#admission" class="nav-link py-2">Admission</a>
+        <a href="#contact" class="nav-link py-2">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home" class="hero-accent pt-12 pb-14 text-white">
+    <div class="mx-auto w-full max-width px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-8 lg:grid-cols-2 lg:items-center">
+        <div class="space-y-6">
+          <p class="text-base font-semibold uppercase tracking-widest text-[#6FC3CF]">Established March 2022 • Peshawar, KPK</p>
+          <h1 class="text-4xl font-extrabold leading-tight sm:text-5xl">Your Path to Success Starts Here</h1>
+          <p class="text-lg text-[#E4F5FB]">Pakistan's trusted IELTS & English preparation academy in Peshawar. Join us & feel the difference.</p>
+          <div class="flex flex-wrap gap-4">
+            <a href="#contact" class="rounded-xl bg-[#46A9B8] px-5 py-3 text-base font-bold text-white transition hover:bg-[#6FC3CF]">Enroll Now</a>
+            <a href="#results" class="rounded-xl border border-white/80 px-5 py-3 text-base font-semibold text-white transition hover:bg-white hover:text-primary">View Results</a>
+          </div>
+          <p class="max-w-xl text-sm text-[#D5EDF3]">Lead Instructor: Sir Zafar Ali. Full modules for IELTS Academic, General, Life Skills, Spoken English, PTE, TOEFL, OET. Secure your seat now.</p>
+        </div>
+        <div class="rounded-3xl border border-white/30 bg-white/10 p-5 shadow-xl">
+          <img src="images/classmain.jpg" alt="Classroom" class="h-72 w-full rounded-2xl object-cover" />
+        </div>
+      </div>
+    </div>
+    <div class="mt-10 border-t border-white/30 bg-white/6">
+      <div class="mx-auto flex max-width flex-col gap-3 px-4 py-4 text-sm text-white sm:flex-row sm:justify-between">
+        <span>8,895+ Facebook Followers</span>
+        <span>100% Recommendation Rate</span>
+        <span>51+ Reviews</span>
+        <span>Founded 2022</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- About -->
+  <section id="about" class="py-14">
+    <div class="mx-auto max-width px-4 sm:px-6 lg:px-8">
+      <div class="mb-8 text-center">
+        <h2 class="section-title text-3xl font-bold">About ABS English Academy</h2>
+        <p class="mt-3 text-slate-600">We provide services for all international English exams and help you reach your target band with confidence.</p>
+      </div>
+      <div class="grid gap-6 lg:grid-cols-2">
+        <div class="rounded-2xl bg-white p-6 shadow-md">
+          <h3 class="text-xl font-bold text-primary">Who We Are</h3>
+          <p class="mt-3 text-slate-700">ABS English Academy is a Peshawar-based IELTS and English language academy. Founded in March 2022, we specialize in IELTS Academic / General, Life Skills, Spoken English and international exam coaching in Shaheen Town, University Road.</p>
+          <ul class="mt-4 space-y-2 text-slate-700">
+            <li>• Lead Instructor: Sir Zafar Ali</li>
+            <li>• Location: 1st Floor of Dahlez Food, Next to Allied Bank</li>
+            <li>• Certified training for academic and migration goals</li>
+            <li>• Small batch sizes, limited seats</li>
+          </ul>
+        </div>
+        <div class="rounded-2xl bg-white p-6 shadow-md">
+          <h3 class="text-xl font-bold text-primary">Key Facts</h3>
+          <div class="mt-4 space-y-4">
+            <div class="rounded-xl border border-slate-200 bg-[#F2F4F5] p-4">
+              <p class="text-sm font-semibold text-slate-900">Location</p>
+              <p>Shaheen Town, University Road, Peshawar, Pakistan</p>
+            </div>
+            <div class="rounded-xl border border-slate-200 bg-[#F2F4F5] p-4">
+              <p class="text-sm font-semibold text-slate-900">Service Area</p>
+              <p>Khyber Pakhtunkhwa (KPK), Pakistan</p>
+            </div>
+            <div class="rounded-xl border border-slate-200 bg-[#F2F4F5] p-4">
+              <p class="text-sm font-semibold text-slate-900">Facebook</p>
+              <p>8,895 Likes | 8,800 Followers | 51 Reviews | 100% Recommend</p>
+            </div>
+            <div class="rounded-xl border border-slate-200 bg-[#F2F4F5] p-4">
+              <p class="text-sm font-semibold text-slate-900">Lead Instructor</p>
+              <p>Sir Zafar Ali (personal coaching, result-driven methodology)</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-14 bg-white">
+    <div class="mx-auto max-width px-4 sm:px-6 lg:px-8">
+      <div class="mb-8 text-center">
+        <h2 class="section-title text-3xl font-bold">Our Services</h2>
+        <p class="mt-3 text-slate-600">Complete courses for every English proficiency path. Professional coaching, exam strategies, and live practice.</p>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="service-card rounded-2xl border border-gray-200 bg-[#F9FAFB] p-5 transition hover:-translate-y-1 hover:shadow-xl">
+          <h3 class="text-lg font-bold text-primary">IELTS Academic</h3>
+          <p class="mt-2 text-sm text-slate-700">Complete Listening, Reading, Writing, Speaking training for academic band goals.</p>
+        </article>
+        <article class="service-card rounded-2xl border border-gray-200 bg-[#F9FAFB] p-5 transition hover:-translate-y-1 hover:shadow-xl">
+          <h3 class="text-lg font-bold text-primary">IELTS General</h3>
+          <p class="mt-2 text-sm text-slate-700">General Training for immigration and work visas with real exam simulation.</p>
+        </article>
+        <article class="service-card rounded-2xl border border-gray-200 bg-[#F9FAFB] p-5 transition hover:-translate-y-1 hover:shadow-xl">
+          <h3 class="text-lg font-bold text-primary">IELTS Life Skills</h3>
+          <p class="mt-2 text-sm text-slate-700">A1/B1 courses for UK family route and visa approvals.</p>
+        </article>
+        <article class="service-card rounded-2xl border border-gray-200 bg-[#F9FAFB] p-5 transition hover:-translate-y-1 hover:shadow-xl">
+          <h3 class="text-lg font-bold text-primary">Spoken English</h3>
+          <p class="mt-2 text-sm text-slate-700">Communication, confidence and professional language fluency coaching.</p>
+        </article>
+        <article class="service-card rounded-2xl border border-gray-200 bg-[#F9FAFB] p-5 transition hover:-translate-y-1 hover:shadow-xl">
+          <h3 class="text-lg font-bold text-primary">PTE Preparation</h3>
+          <p class="mt-2 text-sm text-slate-700">Comprehensive PTE training with mock tests and scoring strategies.</p>
+        </article>
+        <article class="service-card rounded-2xl border border-gray-200 bg-[#F9FAFB] p-5 transition hover:-translate-y-1 hover:shadow-xl">
+          <h3 class="text-lg font-bold text-primary">TOEFL & OET</h3>
+          <p class="mt-2 text-sm text-slate-700">TOEFL & OET classes for academic and healthcare professionals.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section id="why" class="py-14">
+    <div class="mx-auto max-width px-4 sm:px-6 lg:px-8">
+      <div class="mb-8 text-center">
+        <h2 class="section-title text-3xl font-bold">Why Choose Us</h2>
+        <p class="mt-3 text-slate-600">Trust, proven results and personalised attention.</p>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 text-center shadow-sm transition hover:shadow-md">
+          <h3 class="mt-3 font-bold">Expert Instructor</h3>
+          <p class="mt-1 text-sm text-slate-600">Led by Sir Zafar Ali with exam-focused coaching.</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 text-center shadow-sm transition hover:shadow-md">
+          <h3 class="mt-3 font-bold">Proven Results</h3>
+          <p class="mt-1 text-sm text-slate-600">Band 7+ achievers and multiple success stories.</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 text-center shadow-sm transition hover:shadow-md">
+          <h3 class="mt-3 font-bold">Flexible Timings</h3>
+          <p class="mt-1 text-sm text-slate-600">3 daily slots, fresh batches weekly.</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 text-center shadow-sm transition hover:shadow-md">
+          <h3 class="mt-3 font-bold">Small Batches</h3>
+          <p class="mt-1 text-sm text-slate-600">Personalised attention and strong progress tracking.</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 text-center shadow-sm transition hover:shadow-md">
+          <h3 class="mt-3 font-bold">100% Recommendation</h3>
+          <p class="mt-1 text-sm text-slate-600">51 reviews and full satisfaction score.</p>
+        </div>
+        <div class="rounded-2xl border border-gray-200 bg-white p-6 text-center shadow-sm transition hover:shadow-md">
+          <h3 class="mt-3 font-bold">Affordable & Accessible</h3>
+          <p class="mt-1 text-sm text-slate-600">Central Peshawar location with strong value.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Student Results -->
+  <section id="results" class="py-14 bg-[#F7FBFD]">
+    <div class="mx-auto max-width px-4 sm:px-6 lg:px-8">
+      <div class="mb-8 text-center">
+        <h2 class="section-title text-3xl font-bold">Our Students Speak for Themselves</h2>
+        <p class="mt-2 text-slate-600">Alhamdulillah! 4 IELTS results in a single day — hard work truly pays off.</p>
+      </div>
+      <div class="mb-8 flex flex-col items-center justify-center gap-3 rounded-2xl bg-white p-6 shadow-md sm:flex-row">
+        <div>
+          <p class="text-sm font-semibold text-slate-500">Successful Students</p>
+          <p class="counter text-4xl text-primary" data-target="50">0</p>
+        </div>
+        <div class="h-10 w-px bg-slate-200"></div>
+        <div>
+          <p class="text-sm font-semibold text-slate-500">Verified Reviews</p>
+          <p class="text-4xl text-primary">51+</p>
+        </div>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <h3 class="font-bold">Muhammad Faizan</h3>
+          <p class="text-sm text-slate-500">Band 7.5 (Top Scorer)</p>
+        </article>
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <h3 class="font-bold">Ayesha Akbar</h3>
+          <p class="text-sm text-slate-500">Band 7.5, Listening 8.5</p>
+        </article>
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <h3 class="font-bold">Mian Jafar Shah</h3>
+          <p class="text-sm text-slate-500">Band 7.0</p>
+        </article>
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <h3 class="font-bold">Rida Naveed</h3>
+          <p class="text-sm text-slate-500">Band 7.0</p>
+        </article>
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <h3 class="font-bold">Momina Sajjad</h3>
+          <p class="text-sm text-slate-500">Band 6.5 (Writing 7.0, Speaking 7.5)</p>
+        </article>
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <h3 class="font-bold">Abdul Jabbar</h3>
+          <p class="text-sm text-slate-500">Band 6.5 (Reading & Listening 7.0)</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" class="py-14">
+    <div class="mx-auto max-width px-4 sm:px-6 lg:px-8">
+      <div class="mb-8 text-center">
+        <h2 class="section-title text-3xl font-bold">Class Schedule</h2>
+        <p class="mt-3 text-slate-600">Fresh batches start every Monday (and sometimes Wednesday). Seats are limited — enroll today!</p>
+      </div>
+      <div class="grid gap-4 lg:grid-cols-2">
+        <div class="rounded-2xl bg-white p-6 shadow-md">
+          <h3 class="text-xl font-bold text-primary">Batch Start</h3>
+          <p class="mt-2 text-slate-700">Every Monday & Wednesday</p>
+          <ul class="mt-4 grid gap-2 text-slate-700">
+            <li>• 9:00 AM – 11:00 AM</li>
+            <li>• 3:00 PM – 5:00 PM</li>
+            <li>• 5:00 PM – 7:00 PM</li>
+          </ul>
+          <div class="mt-5 inline-flex items-center gap-2 rounded-full bg-[#FFE9B3] px-4 py-2 text-sm font-semibold text-[#7B4D00]">
+            <i class="fas fa-exclamation-circle"></i> Seats are Limited
+          </div>
+        </div>
+        <div class="rounded-2xl bg-[#214A63] p-6 text-white shadow-md">
+          <h3 class="text-xl font-bold">Enrollment</h3>
+          <p class="mt-2">Call or WhatsApp</p>
+          <p class="mt-1 text-2xl font-bold">+92 319 9163311</p>
+          <a href="#contact" class="mt-4 inline-block rounded-lg bg-[#46A9B8] px-4 py-2 font-semibold text-white transition hover:bg-[#6FC3CF]">Contact Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Admission / Enroll Now -->
+  <section id="admission" class="py-14" style="background:#0f2d57;">
+    <div class="mx-auto max-width px-4 sm:px-6 lg:px-8">
+      <div class="mb-8 text-center text-white">
+        <h2 class="text-3xl font-bold">Admission / Enroll Now</h2>
+        <p class="mt-2 text-slate-200">Complete the form and send your request directly to WhatsApp.</p>
+        <p class="mt-3 text-sm">Prefer to message directly? <a href="https://wa.me/923199163311" target="_blank" class="font-semibold text-[#25D366]">Click here → wa.me/923199163311</a></p>
+      </div>
+      <div class="mx-auto max-w-4xl rounded-3xl bg-white p-6 shadow-xl lg:p-10">
+        <form id="enrollForm" class="space-y-4">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label class="block text-sm font-semibold text-gray-700">Full Name <span class="text-red-600">*</span></label>
+              <input type="text" id="enrollName" required class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-[#214A63] focus:ring-2 focus:ring-[#6FC3CF]" placeholder="Enter your full name" />
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-gray-700">Phone Number <span class="text-red-600">*</span></label>
+              <input type="tel" id="enrollPhone" required class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-[#214A63] focus:ring-2 focus:ring-[#6FC3CF]" placeholder="0312XXXXXXX" />
+            </div>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label class="block text-sm font-semibold text-gray-700">Email Address</label>
+              <input type="email" id="enrollEmail" class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-[#214A63] focus:ring-2 focus:ring-[#6FC3CF]" placeholder="Optional" />
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-gray-700">City / Area</label>
+              <input type="text" id="enrollCity" class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-[#214A63] focus:ring-2 focus:ring-[#6FC3CF]" placeholder="e.g. Peshawar" />
+            </div>
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label class="block text-sm font-semibold text-gray-700">Preferred Class Timing</label>
+              <select id="enrollTiming" class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-[#214A63] focus:ring-2 focus:ring-[#6FC3CF]">
+                <option>9:00 AM – 11:00 AM</option>
+                <option>3:00 PM – 5:00 PM</option>
+                <option>5:00 PM – 7:00 PM</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-sm font-semibold text-gray-700">Course Interested In</label>
+              <select id="enrollCourse" class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-[#214A63] focus:ring-2 focus:ring-[#6FC3CF]">
+                <option>IELTS Academic</option>
+                <option>IELTS General Training</option>
+                <option>IELTS Life Skills (A1/B1)</option>
+                <option>Spoken English</option>
+                <option>PTE Preparation</option>
+                <option>TOEFL Preparation</option>
+                <option>OET Preparation</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-gray-700">Target Band Score</label>
+            <select id="enrollTarget" class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-[#214A63] focus:ring-2 focus:ring-[#6FC3CF]">
+              <option>5.0</option>
+              <option>5.5</option>
+              <option>6.0</option>
+              <option>6.5</option>
+              <option>7.0</option>
+              <option>7.5+</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-gray-700">Any Message / Questions</label>
+            <textarea id="enrollMessage" rows="4" class="mt-1 w-full rounded-lg border border-gray-300 px-3 py-2 focus:border-[#214A63] focus:ring-2 focus:ring-[#6FC3CF]" placeholder="Write your message (optional)"></textarea>
+          </div>
+          <div class="flex items-center justify-between gap-4">
+            <button id="enrollSubmit" type="button" class="inline-flex items-center gap-2 rounded-lg bg-[#25D366] px-5 py-3 text-sm font-bold text-white transition hover:bg-[#1ebc57]">
+              <i class="fab fa-whatsapp"></i> Send via WhatsApp
+            </button>
+            <p class="text-sm text-gray-500">Your details will be sent directly to our WhatsApp. We'll get back to you within 24 hours.</p>
+          </div>
+          <p id="enrollError" class="text-sm text-red-600 hidden"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Announcements -->
+  <section id="news" class="py-14 bg-[#F7FBFD]">
+    <div class="mx-auto max-width px-4 sm:px-6 lg:px-8">
+      <div class="mb-8 text-center">
+        <h2 class="section-title text-3xl font-bold">Announcements</h2>
+        <p class="mt-3 text-slate-600">Latest posts from our Facebook page and academy updates.</p>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <p class="text-sm font-semibold text-primary">New Batch Announcement</p>
+          <p class="mt-2 text-slate-600">IELTS Fresh class — Join us for the coming Monday and Wednesday. Class timings: 9–11am, 3–5pm, 5–7pm. Call/WhatsApp: 0319-9163311</p>
+        </article>
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <p class="text-sm font-semibold text-primary">IELTS Paper Writing</p>
+          <p class="mt-2 text-slate-600">IELTS is introducing a paper option for the Writing test — Love writing with a pen? ✍️</p>
+        </article>
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <p class="text-sm font-semibold text-primary">Speaking Tip</p>
+          <p class="mt-2 text-slate-600">Fluency isn't about speed. It's about how well you connect your ideas. Use professional strategies to stay organized and confident under pressure.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" class="py-14">
+    <div class="mx-auto max-width px-4 sm:px-6 lg:px-8">
+      <div class="mb-8 text-center">
+        <h2 class="section-title text-3xl font-bold">Student Testimonials</h2>
+        <p class="mt-3 text-slate-600">100% recommendation rate from 51+ reviews.</p>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <p class="mb-3 text-slate-700">“Sir Zafar guided me to 7.5 in just 8 weeks. The classes are clear, motivating, and full of real exam practice.”</p>
+          <p class="font-bold">Ayesha Akbar</p>
+          <p class="text-xs text-slate-500">★★★★★</p>
+        </article>
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <p class="mb-3 text-slate-700">“My band increased from 6.0 to 7.0. Great support for writing and speaking modules.”</p>
+          <p class="font-bold">Mian Jafar Shah</p>
+          <p class="text-xs text-slate-500">★★★★★</p>
+        </article>
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <p class="mb-3 text-slate-700">“The batch was small and every student got personal feedback. Highly recommended!”</p>
+          <p class="font-bold">Momina Sajjad</p>
+          <p class="text-xs text-slate-500">★★★★★</p>
+        </article>
+        <article class="rounded-2xl bg-white p-5 shadow-sm">
+          <p class="mb-3 text-slate-700">“Thanks to ABS, I secured OET and IELTS prep done in one place with care and expertise.</p>
+          <p class="font-bold">Husain Nawaz</p>
+          <p class="text-xs text-slate-500">★★★★★</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-14 bg-white">
+    <div class="mx-auto max-width px-4 sm:px-6 lg:px-8">
+      <div class="grid gap-6 lg:grid-cols-2">
+        <div>
+          <h2 class="section-title text-3xl font-bold">Contact Us</h2>
+          <p class="mt-2 text-slate-600">Ready for class? Reach out now and book the next batch.</p>
+          <div class="mt-6 space-y-4 text-slate-700">
+            <p><strong>Phone / WhatsApp:</strong> <a href="tel:+923199163311" class="text-primary">+92 319 9163311</a></p>
+            <p><strong>Email:</strong> <a href="mailto:info.absenglish@gmail.com" class="text-primary">info.absenglish@gmail.com</a></p>
+            <p><strong>Address:</strong> 1st Floor of Dahlez Food, Next to Allied Bank, Opposite Custom House, Shaheen Town, University Road, Peshawar, Pakistan – 25000</p>
+            <p><strong>Facebook:</strong> <a href="https://www.facebook.com/share/1A42tm512j/?mibextid=wwXIfr" target="_blank" class="text-primary">facebook.com/absenglishacademy</a></p>
+          </div>
+          <div class="mt-6 aspect-video overflow-hidden rounded-2xl border border-gray-200 shadow-sm">
+            <iframe class="h-full w-full" src="https://www.google.com/maps?q=34.00047993,71.49519879&z=15&output=embed" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-[#F7FBFD] p-6 shadow-md">
+          <h3 class="text-xl font-bold text-primary">Send a Message</h3>
+          <form id="contactForm" class="mt-4 space-y-4" onsubmit="return false;">
+            <input type="text" required class="w-full rounded-lg border border-gray-300 p-3" placeholder="Full Name" />
+            <input type="tel" required class="w-full rounded-lg border border-gray-300 p-3" placeholder="Phone Number" />
+            <input type="email" required class="w-full rounded-lg border border-gray-300 p-3" placeholder="Email" />
+            <textarea required class="w-full rounded-lg border border-gray-300 p-3" rows="4" placeholder="Message"></textarea>
+            <button type="submit" class="w-full rounded-xl bg-primary px-4 py-3 text-white transition hover:bg-[#1b3d54]">Submit</button>
+          </form>
+          <p id="formMessage" class="mt-3 text-sm text-green-600 hidden">Thank you! We will contact you within 24 hours.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-gray-200 bg-[#214A63] py-10 text-white">
+    <div class="mx-auto flex w-full max-width flex-col gap-10 px-4 sm:px-6 lg:px-8 lg:flex-row lg:justify-between">
+      <div class="max-w-sm">
+        <h3 class="text-2xl font-bold">ABS English Academy</h3>
+        <p class="mt-2 text-sm text-[#D6E9F4]">Your Path to Success Starts Here | Proven IELTS & English coaching in Peshawar.</p>
+        <p class="mt-3 text-sm text-[#D6E9F4]">1st Floor of Dahlez Food, Next to Allied Bank, Opposite Custom House, Shaheen Town, University Road, Peshawar, Pakistan – 25000</p>
+      </div>
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div>
+          <h4 class="text-lg font-semibold text-[#A9CDE0]">Quick Links</h4>
+          <ul class="mt-3 space-y-2 text-sm text-[#D6E9F4]">
+            <li><a href="#home" class="hover:text-white">Home</a></li>
+            <li><a href="#about" class="hover:text-white">About</a></li>
+            <li><a href="#services" class="hover:text-white">Services</a></li>
+            <li><a href="#admission" class="hover:text-white">Admission</a></li>
+            <li><a href="#contact" class="hover:text-white">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-lg font-semibold text-[#A9CDE0]">Contact</h4>
+          <ul class="mt-3 space-y-2 text-sm text-[#D6E9F4]">
+            <li>Phone: <a href="tel:+923199163311" class="hover:text-white">+92 319 9163311</a></li>
+            <li>Email: <a href="mailto:info.absenglish@gmail.com" class="hover:text-white">info.absenglish@gmail.com</a></li>
+            <li>Facebook: <a href="https://www.facebook.com/share/1A42tm512j/?mibextid=wwXIfr" target="_blank" class="hover:text-white">facebook.com/absenglishacademy</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-8 border-t border-white/20 px-4 text-center text-xs text-[#B8D7EB] sm:px-6 lg:px-8">© 2025 ABS English Academy. All rights reserved.</div>
+  </footer>
+
+  <script>
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('show');
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.animate-fade, .service-card, .glass').forEach((el) => {
+      el.classList.add('animate-fade');
+      observer.observe(el);
+    });
+
+    // Counter animation
+    const counters = document.querySelectorAll('.counter');
+    const countObserver = new IntersectionObserver((entries, io) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          const target = Number(el.dataset.target);
+          let current = 0;
+          const step = Math.max(1, Math.floor(target / 60));
+          const interval = setInterval(() => {
+            current += step;
+            if (current >= target) {
+              el.textContent = target + '+';
+              clearInterval(interval);
+            } else {
+              el.textContent = current + '+';
+            }
+          }, 25);
+          io.unobserve(el);
+        }
+      });
+    }, { threshold: 0.3 });
+
+    counters.forEach((c) => countObserver.observe(c));
+
+    // Navbar active links
+    const sections = document.querySelectorAll('section[id], main[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+    const navObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          navLinks.forEach((link) => {
+            link.classList.toggle('text-accent', link.getAttribute('href') === '#' + id);
+            link.classList.toggle('text-primary', link.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { threshold: 0.5 });
+    sections.forEach((section) => navObserver.observe(section));
+
+    // Mobile menu toggle
+    document.querySelector('[data-menu-btn]').addEventListener('click', () => {
+      const menu = document.querySelector('[data-menu]');
+      menu.classList.toggle('hidden');
+    });
+
+    // Close mobile menu on link click
+    document.querySelectorAll('[data-menu] a').forEach((link) => {
+      link.addEventListener('click', () => document.querySelector('[data-menu]').classList.add('hidden'));
+    });
+
+    // Contact form confirm
+    document.getElementById('contactForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const msg = document.getElementById('formMessage');
+      msg.classList.remove('hidden');
+      setTimeout(() => msg.classList.add('hidden'), 4500);
+      e.target.reset();
+    });
+
+    // Enrollment WhatsApp form
+    document.getElementById('enrollSubmit').addEventListener('click', () => {
+      const name = document.getElementById('enrollName').value.trim();
+      const phone = document.getElementById('enrollPhone').value.trim();
+      const email = document.getElementById('enrollEmail').value.trim() || 'N/A';
+      const city = document.getElementById('enrollCity').value.trim() || 'N/A';
+      const timing = document.getElementById('enrollTiming').value;
+      const course = document.getElementById('enrollCourse').value;
+      const target = document.getElementById('enrollTarget').value;
+      const message = document.getElementById('enrollMessage').value.trim() || 'N/A';
+      const errorEl = document.getElementById('enrollError');
+
+      if (!name || !phone) {
+        errorEl.textContent = 'Please enter your name and phone number to proceed.';
+        errorEl.classList.remove('hidden');
+        return;
+      }
+
+      if (phone.length < 8 || !/^\+?[0-9]{8,20}$/.test(phone.replace(/\s+/g, '')) ) {
+        errorEl.textContent = 'Please enter a valid phone number.';
+        errorEl.classList.remove('hidden');
+        return;
+      }
+
+      errorEl.classList.add('hidden');
+
+      const template = `New Admission Inquiry — ABS English Academy\nName: ${name}\nPhone: ${phone}\nEmail: ${email}\nCity: ${city}\nPreferred Timing: ${timing}\nCourse: ${course}\nTarget Band: ${target}\nMessage: ${message}`;
+      const encoded = encodeURIComponent(template);
+      const waUrl = `https://wa.me/923199163311?text=${encoded}`;
+
+      window.open(waUrl, '_blank');
+    });
+
+    // Sticky nav background
+    const header = document.querySelector('header');
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        header.classList.add('navbar-scrolled');
+      } else {
+        header.classList.remove('navbar-scrolled');
+      }
+    });
+  </script>
+</body>
+</html>
